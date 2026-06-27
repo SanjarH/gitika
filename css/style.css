@@ -3,12 +3,15 @@ body{
 }
 
 .hero {
+  background-image: url("../image/20250521_142957.jpg") !important;
+  background-size: cover;
+  height: 100vh;
   font-size: 30px;
   color: violet;
   font-family:'Courier New', Courier, monospace ;
   display: flex;  /* space between image and text */
   align-items: center;
-  margin: 0 20px;
+
 }
 
 .image-wrapper {
@@ -21,7 +24,7 @@ body{
   height: auto;
   border-radius: 20px;
   border: 2px solid violet;
-
+  display: none
 }
 
 
