@@ -2,21 +2,31 @@ body{
     background-color: black;
 }
 
-.image-wrapper {
-  width: 40%;
-          /* or width: 40%; to be responsive */
-  margin-left: 20px; 
-}
-
 .hero {
   font-size: 30px;
   color: violet;
   font-family:'Courier New', Courier, monospace ;
   display: flex;  /* space between image and text */
   align-items: center;
+  margin: 0 20px;
 }
 
+.image-wrapper {
+  width: 40%;
+          /* or width: 40%; to be responsive */
+
+}
+.image-wrapper img {
+  width: 100%;
+  height: auto;
+  border-radius: 20px;
+  border: 2px solid violet;
+
+}
+
+
 .text-wrapper {
+   width: 60%;
     align-items: right;
     padding: 30px 40px;
     color: violet;
@@ -37,7 +47,7 @@ body{
 
 .about {
   padding: 40px 20px;
-  max-width: 800px;
+ 
   margin: 0 auto;
   font-size: 20px;
 }
@@ -65,7 +75,7 @@ html {
   align-items: flex-start;
   width: 100%;
   min-height: 100px;
-  padding: 0 9%;
+  padding: 0 2rem;
   box-sizing: border-box;
   }
 
